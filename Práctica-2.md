@@ -11,7 +11,7 @@
 
 # Desarrollo
 ## Script 1:
-
+`awk -F',' '{print $9}' Descargas/logs.csv | sort | uniq`
 
 ## Script 2
 
