@@ -11,6 +11,8 @@
 
 # Desarrollo
 ## Script 1:
+El comando a continuaciòn utilizado awk de acuerdo a su documentaciòn [1]:
+
 `awk -F',' '{print $9}' Descargas/logs.csv | sort | uniq`
 
 ## Script 2
@@ -22,4 +24,4 @@
 *
 *
 # Referencias
-* 
+* [1] D. Lemonaki, «The Linux AWK Command – Linux and Unix Usage Syntax Examples», freeCodeCamp.org, 12 de octubre de 2021. https://www.freecodecamp.org/news/the-linux-awk-command-linux-and-unix-usage-syntax-examples/
