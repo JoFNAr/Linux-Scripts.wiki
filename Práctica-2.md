@@ -1,6 +1,7 @@
 # Resumen
 
 # Introducción
+Hablar de AWK y manejo de scripts
 
 ## Objetivos
 ### Objetivo General
@@ -11,9 +12,9 @@
 
 # Desarrollo
 ## Script 1:
-El comando a continuaciòn utilizado awk de acuerdo a su documentaciòn [1]:
+El comando a continuación utilizado awk de acuerdo a su documentación [1]:
 
-`awk -F',' '{print $9}' Descargas/logs.csv | sort | uniq`
+`awk -F',' '{print $9}' Descargas/logs.csv | sort | uniq` # Este es un comentario
 
 ## Script 2
 
